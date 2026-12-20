@@ -1,0 +1,618 @@
+{
+  "source": "datasets/multitrash",
+  "destination": "datasets/multitrash_clean",
+  "annotation_source": "existing non-empty YOLO segmentation labels only",
+  "ai_generated_annotations_used": false,
+  "class_count": 29,
+  "splits": {
+    "train": {
+      "source_images": 3113,
+      "included_images": 2242,
+      "excluded_empty_label_images": 871,
+      "excluded_missing_label_images": 0,
+      "annotations": 13467,
+      "class_distribution": [
+        {
+          "class_id": 0,
+          "class_name": "aluminum",
+          "annotations": 1145
+        },
+        {
+          "class_id": 1,
+          "class_name": "biowaste",
+          "annotations": 131
+        },
+        {
+          "class_id": 2,
+          "class_name": "cardboard",
+          "annotations": 848
+        },
+        {
+          "class_id": 3,
+          "class_name": "egg shell",
+          "annotations": 75
+        },
+        {
+          "class_id": 4,
+          "class_name": "facemask",
+          "annotations": 210
+        },
+        {
+          "class_id": 5,
+          "class_name": "food",
+          "annotations": 195
+        },
+        {
+          "class_id": 6,
+          "class_name": "food wrapper",
+          "annotations": 1044
+        },
+        {
+          "class_id": 7,
+          "class_name": "fruit peels",
+          "annotations": 191
+        },
+        {
+          "class_id": 8,
+          "class_name": "glass",
+          "annotations": 44
+        },
+        {
+          "class_id": 9,
+          "class_name": "glass bottle",
+          "annotations": 1332
+        },
+        {
+          "class_id": 10,
+          "class_name": "metal",
+          "annotations": 309
+        },
+        {
+          "class_id": 11,
+          "class_name": "paper",
+          "annotations": 1070
+        },
+        {
+          "class_id": 12,
+          "class_name": "paper container",
+          "annotations": 61
+        },
+        {
+          "class_id": 13,
+          "class_name": "pet bottle",
+          "annotations": 620
+        },
+        {
+          "class_id": 14,
+          "class_name": "plastic",
+          "annotations": 187
+        },
+        {
+          "class_id": 15,
+          "class_name": "plastic bag",
+          "annotations": 698
+        },
+        {
+          "class_id": 16,
+          "class_name": "plastic bottle",
+          "annotations": 597
+        },
+        {
+          "class_id": 17,
+          "class_name": "plastic container",
+          "annotations": 945
+        },
+        {
+          "class_id": 18,
+          "class_name": "plastic sachet",
+          "annotations": 894
+        },
+        {
+          "class_id": 19,
+          "class_name": "plastic straw",
+          "annotations": 224
+        },
+        {
+          "class_id": 20,
+          "class_name": "rubber",
+          "annotations": 2
+        },
+        {
+          "class_id": 21,
+          "class_name": "shoe",
+          "annotations": 14
+        },
+        {
+          "class_id": 22,
+          "class_name": "slipper",
+          "annotations": 40
+        },
+        {
+          "class_id": 23,
+          "class_name": "styrofoam",
+          "annotations": 895
+        },
+        {
+          "class_id": 24,
+          "class_name": "treeleaves",
+          "annotations": 791
+        },
+        {
+          "class_id": 25,
+          "class_name": "uht carton",
+          "annotations": 147
+        },
+        {
+          "class_id": 26,
+          "class_name": "vegetable peels",
+          "annotations": 617
+        },
+        {
+          "class_id": 27,
+          "class_name": "wastecloth",
+          "annotations": 14
+        },
+        {
+          "class_id": 28,
+          "class_name": "wrapper",
+          "annotations": 127
+        }
+      ]
+    },
+    "valid": {
+      "source_images": 889,
+      "included_images": 671,
+      "excluded_empty_label_images": 218,
+      "excluded_missing_label_images": 0,
+      "annotations": 3667,
+      "class_distribution": [
+        {
+          "class_id": 0,
+          "class_name": "aluminum",
+          "annotations": 382
+        },
+        {
+          "class_id": 1,
+          "class_name": "biowaste",
+          "annotations": 35
+        },
+        {
+          "class_id": 2,
+          "class_name": "cardboard",
+          "annotations": 231
+        },
+        {
+          "class_id": 3,
+          "class_name": "egg shell",
+          "annotations": 33
+        },
+        {
+          "class_id": 4,
+          "class_name": "facemask",
+          "annotations": 56
+        },
+        {
+          "class_id": 5,
+          "class_name": "food",
+          "annotations": 58
+        },
+        {
+          "class_id": 6,
+          "class_name": "food wrapper",
+          "annotations": 269
+        },
+        {
+          "class_id": 7,
+          "class_name": "fruit peels",
+          "annotations": 94
+        },
+        {
+          "class_id": 8,
+          "class_name": "glass",
+          "annotations": 8
+        },
+        {
+          "class_id": 9,
+          "class_name": "glass bottle",
+          "annotations": 232
+        },
+        {
+          "class_id": 10,
+          "class_name": "metal",
+          "annotations": 75
+        },
+        {
+          "class_id": 11,
+          "class_name": "paper",
+          "annotations": 433
+        },
+        {
+          "class_id": 12,
+          "class_name": "paper container",
+          "annotations": 28
+        },
+        {
+          "class_id": 13,
+          "class_name": "pet bottle",
+          "annotations": 155
+        },
+        {
+          "class_id": 14,
+          "class_name": "plastic",
+          "annotations": 63
+        },
+        {
+          "class_id": 15,
+          "class_name": "plastic bag",
+          "annotations": 247
+        },
+        {
+          "class_id": 16,
+          "class_name": "plastic bottle",
+          "annotations": 155
+        },
+        {
+          "class_id": 17,
+          "class_name": "plastic container",
+          "annotations": 269
+        },
+        {
+          "class_id": 18,
+          "class_name": "plastic sachet",
+          "annotations": 226
+        },
+        {
+          "class_id": 19,
+          "class_name": "plastic straw",
+          "annotations": 47
+        },
+        {
+          "class_id": 20,
+          "class_name": "rubber",
+          "annotations": 0
+        },
+        {
+          "class_id": 21,
+          "class_name": "shoe",
+          "annotations": 7
+        },
+        {
+          "class_id": 22,
+          "class_name": "slipper",
+          "annotations": 19
+        },
+        {
+          "class_id": 23,
+          "class_name": "styrofoam",
+          "annotations": 182
+        },
+        {
+          "class_id": 24,
+          "class_name": "treeleaves",
+          "annotations": 103
+        },
+        {
+          "class_id": 25,
+          "class_name": "uht carton",
+          "annotations": 35
+        },
+        {
+          "class_id": 26,
+          "class_name": "vegetable peels",
+          "annotations": 171
+        },
+        {
+          "class_id": 27,
+          "class_name": "wastecloth",
+          "annotations": 12
+        },
+        {
+          "class_id": 28,
+          "class_name": "wrapper",
+          "annotations": 42
+        }
+      ]
+    },
+    "test": {
+      "source_images": 445,
+      "included_images": 319,
+      "excluded_empty_label_images": 126,
+      "excluded_missing_label_images": 0,
+      "annotations": 1860,
+      "class_distribution": [
+        {
+          "class_id": 0,
+          "class_name": "aluminum",
+          "annotations": 117
+        },
+        {
+          "class_id": 1,
+          "class_name": "biowaste",
+          "annotations": 17
+        },
+        {
+          "class_id": 2,
+          "class_name": "cardboard",
+          "annotations": 104
+        },
+        {
+          "class_id": 3,
+          "class_name": "egg shell",
+          "annotations": 7
+        },
+        {
+          "class_id": 4,
+          "class_name": "facemask",
+          "annotations": 39
+        },
+        {
+          "class_id": 5,
+          "class_name": "food",
+          "annotations": 32
+        },
+        {
+          "class_id": 6,
+          "class_name": "food wrapper",
+          "annotations": 136
+        },
+        {
+          "class_id": 7,
+          "class_name": "fruit peels",
+          "annotations": 35
+        },
+        {
+          "class_id": 8,
+          "class_name": "glass",
+          "annotations": 0
+        },
+        {
+          "class_id": 9,
+          "class_name": "glass bottle",
+          "annotations": 156
+        },
+        {
+          "class_id": 10,
+          "class_name": "metal",
+          "annotations": 50
+        },
+        {
+          "class_id": 11,
+          "class_name": "paper",
+          "annotations": 138
+        },
+        {
+          "class_id": 12,
+          "class_name": "paper container",
+          "annotations": 23
+        },
+        {
+          "class_id": 13,
+          "class_name": "pet bottle",
+          "annotations": 39
+        },
+        {
+          "class_id": 14,
+          "class_name": "plastic",
+          "annotations": 52
+        },
+        {
+          "class_id": 15,
+          "class_name": "plastic bag",
+          "annotations": 111
+        },
+        {
+          "class_id": 16,
+          "class_name": "plastic bottle",
+          "annotations": 113
+        },
+        {
+          "class_id": 17,
+          "class_name": "plastic container",
+          "annotations": 132
+        },
+        {
+          "class_id": 18,
+          "class_name": "plastic sachet",
+          "annotations": 173
+        },
+        {
+          "class_id": 19,
+          "class_name": "plastic straw",
+          "annotations": 43
+        },
+        {
+          "class_id": 20,
+          "class_name": "rubber",
+          "annotations": 0
+        },
+        {
+          "class_id": 21,
+          "class_name": "shoe",
+          "annotations": 3
+        },
+        {
+          "class_id": 22,
+          "class_name": "slipper",
+          "annotations": 26
+        },
+        {
+          "class_id": 23,
+          "class_name": "styrofoam",
+          "annotations": 144
+        },
+        {
+          "class_id": 24,
+          "class_name": "treeleaves",
+          "annotations": 29
+        },
+        {
+          "class_id": 25,
+          "class_name": "uht carton",
+          "annotations": 17
+        },
+        {
+          "class_id": 26,
+          "class_name": "vegetable peels",
+          "annotations": 96
+        },
+        {
+          "class_id": 27,
+          "class_name": "wastecloth",
+          "annotations": 3
+        },
+        {
+          "class_id": 28,
+          "class_name": "wrapper",
+          "annotations": 25
+        }
+      ]
+    }
+  },
+  "overall_class_distribution": [
+    {
+      "class_id": 0,
+      "class_name": "aluminum",
+      "annotations": 1644
+    },
+    {
+      "class_id": 1,
+      "class_name": "biowaste",
+      "annotations": 183
+    },
+    {
+      "class_id": 2,
+      "class_name": "cardboard",
+      "annotations": 1183
+    },
+    {
+      "class_id": 3,
+      "class_name": "egg shell",
+      "annotations": 115
+    },
+    {
+      "class_id": 4,
+      "class_name": "facemask",
+      "annotations": 305
+    },
+    {
+      "class_id": 5,
+      "class_name": "food",
+      "annotations": 285
+    },
+    {
+      "class_id": 6,
+      "class_name": "food wrapper",
+      "annotations": 1449
+    },
+    {
+      "class_id": 7,
+      "class_name": "fruit peels",
+      "annotations": 320
+    },
+    {
+      "class_id": 8,
+      "class_name": "glass",
+      "annotations": 52
+    },
+    {
+      "class_id": 9,
+      "class_name": "glass bottle",
+      "annotations": 1720
+    },
+    {
+      "class_id": 10,
+      "class_name": "metal",
+      "annotations": 434
+    },
+    {
+      "class_id": 11,
+      "class_name": "paper",
+      "annotations": 1641
+    },
+    {
+      "class_id": 12,
+      "class_name": "paper container",
+      "annotations": 112
+    },
+    {
+      "class_id": 13,
+      "class_name": "pet bottle",
+      "annotations": 814
+    },
+    {
+      "class_id": 14,
+      "class_name": "plastic",
+      "annotations": 302
+    },
+    {
+      "class_id": 15,
+      "class_name": "plastic bag",
+      "annotations": 1056
+    },
+    {
+      "class_id": 16,
+      "class_name": "plastic bottle",
+      "annotations": 865
+    },
+    {
+      "class_id": 17,
+      "class_name": "plastic container",
+      "annotations": 1346
+    },
+    {
+      "class_id": 18,
+      "class_name": "plastic sachet",
+      "annotations": 1293
+    },
+    {
+      "class_id": 19,
+      "class_name": "plastic straw",
+      "annotations": 314
+    },
+    {
+      "class_id": 20,
+      "class_name": "rubber",
+      "annotations": 2
+    },
+    {
+      "class_id": 21,
+      "class_name": "shoe",
+      "annotations": 24
+    },
+    {
+      "class_id": 22,
+      "class_name": "slipper",
+      "annotations": 85
+    },
+    {
+      "class_id": 23,
+      "class_name": "styrofoam",
+      "annotations": 1221
+    },
+    {
+      "class_id": 24,
+      "class_name": "treeleaves",
+      "annotations": 923
+    },
+    {
+      "class_id": 25,
+      "class_name": "uht carton",
+      "annotations": 199
+    },
+    {
+      "class_id": 26,
+      "class_name": "vegetable peels",
+      "annotations": 884
+    },
+    {
+      "class_id": 27,
+      "class_name": "wastecloth",
+      "annotations": 29
+    },
+    {
+      "class_id": 28,
+      "class_name": "wrapper",
+      "annotations": 194
+    }
+  ]
+}

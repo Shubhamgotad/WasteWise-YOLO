@@ -1,0 +1,48 @@
+# Python environments and bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+credentials.*
+
+# Model checkpoints and training outputs
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+**/model_cache/
+/runs/
+
+# Generated audit, annotation, and review outputs
+/reports/empty_label_audit/
+/reports/missing_annotation_candidates/
+/empty_label_review/
+/empty_labels_preview.jpg
+/preview_*.jpg
+*.log
+/logs/
+/.cache/
+
+# Local source dataset (kept locally; clean dataset remains included)
+/datasets/multitrash/
+
+# IDE and operating-system files
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+Desktop.ini

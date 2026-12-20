@@ -1,0 +1,41 @@
+train: train/images
+val: valid/images
+test: test/images
+nc: 29
+names:
+- aluminum
+- biowaste
+- cardboard
+- egg shell
+- facemask
+- food
+- food wrapper
+- fruit peels
+- glass
+- glass bottle
+- metal
+- paper
+- paper container
+- pet bottle
+- plastic
+- plastic bag
+- plastic bottle
+- plastic container
+- plastic sachet
+- plastic straw
+- rubber
+- shoe
+- slipper
+- styrofoam
+- treeleaves
+- uht carton
+- vegetable peels
+- wastecloth
+- wrapper
+roboflow:
+  workspace: shubham-gotad
+  project: multitrash-oreqi
+  version: 1
+  license: CC BY 4.0
+  url: https://app.roboflow.com/shubham-gotad/multitrash-oreqi/1
+path: datasets/multitrash_clean
